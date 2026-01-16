@@ -1,0 +1,17 @@
+STUDENT REPORT
+----------------------------------------
+Student ID : S1
+Name       : Ravi
+Marks      : 85
+Grade      : A
+----------------------------------------
+Student ID : S2
+Name       : Meena
+Marks      : 62
+Grade      : B
+----------------------------------------
+Student ID : S3
+Name       : Kiran
+Marks      : 40
+Grade      : C
+----------------------------------------
